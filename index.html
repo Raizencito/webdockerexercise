@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaStack, equipo de desarrollo web y soluciones digitales.">
+  <title>NovaStack | Equipo de desarrollo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span>NovaStack</span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#equipo">Equipo</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <button id="themeButton" class="theme-button" type="button" aria-label="Cambiar tema" aria-pressed="false">
+      <span aria-hidden="true">☀</span>
+    </button>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> Equipo de desarrollo web</p>
+        <h1>Ideas claras.<br><em>Soluciones que funcionan.</em></h1>
+        <p class="hero-text">
+          Somos NovaStack, un equipo de estudiantes orientado al desarrollo de
+          experiencias web modernas, funcionales y fáciles de mantener.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#equipo">Conocer al equipo</a>
+          <a class="button secondary" href="#habilidades">Ver habilidades</a>
+        </div>
+      </div>
+
+      <div class="terminal-card reveal" aria-label="Resumen técnico del proyecto">
+        <div class="terminal-bar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title">novastack — docker</span>
+        </div>
+        <div class="terminal-body" aria-hidden="true">
+          <p><span class="prompt">$</span> docker build -t webdocker:1.0 .</p>
+          <p class="muted">[+] Building complete</p>
+          <p><span class="prompt">$</span> docker run -d -p 8080:80 webdocker:1.0</p>
+          <p class="success">✓ Aplicación disponible</p>
+          <div class="status-row">
+            <span class="pulse"></span>
+            <span id="serviceStatus">Servicio activo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipo" class="section">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Quiénes somos</p>
+        <h2>Tres perfiles, un mismo objetivo</h2>
+        <p>Combinamos diseño, programación y despliegue para convertir una idea en un producto web completo.</p>
+      </div>
+
+      <div class="team-grid">
+        <article class="member-card reveal">
+          <div class="avatar avatar-one" aria-hidden="true">AA</div>
+          <p class="member-number">01</p>
+          <h3>Alan Gadiel Aguilar Morales</h3>
+          <p class="role">Frontend &amp; UI/UX</p>
+          <p>Diseña interfaces claras y desarrolla experiencias web adaptables a distintos dispositivos.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>Diseño UI</span></div>
+        </article>
+
+        <article class="member-card reveal">
+          <div class="avatar avatar-two" aria-hidden="true">JC</div>
+          <p class="member-number">02</p>
+          <h3>Juan Cristian Cruz Quispe</h3>
+          <p class="role">JavaScript &amp; Control de versiones</p>
+          <p>Implementa interacciones y organiza el trabajo colaborativo mediante repositorios de código.</p>
+          <div class="tags"><span>JavaScript</span><span>Git</span><span>GitHub</span></div>
+        </article>
+
+        <article class="member-card reveal">
+          <div class="avatar avatar-three" aria-hidden="true">YT</div>
+          <p class="member-number">03</p>
+          <h3>Yostin Santiago Gabriel Torrez Nina</h3>
+          <p class="role">Docker &amp; Despliegue</p>
+          <p>Prepara entornos reproducibles y configura contenedores para publicar aplicaciones de forma consistente.</p>
+          <div class="tags"><span>Docker</span><span>Nginx</span><span>Cloud</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section skills-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Cómo trabajamos</p>
+        <h2>Del código al contenedor</h2>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card reveal">
+          <span>01</span>
+          <h3>Diseñamos</h3>
+          <p>Definimos una estructura visual accesible, responsive y coherente con el objetivo del proyecto.</p>
+        </article>
+        <article class="process-card reveal">
+          <span>02</span>
+          <h3>Desarrollamos</h3>
+          <p>Construimos la interfaz con HTML semántico, CSS moderno y JavaScript sin dependencias externas.</p>
+        </article>
+        <article class="process-card reveal">
+          <span>03</span>
+          <h3>Contenerizamos</h3>
+          <p>Empaquetamos el sitio con Nginx y Docker para ejecutarlo igual en cualquier equipo compatible.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="cta-section reveal">
+      <p class="eyebrow"><span></span> WebNova S.R.L.</p>
+      <h2>Construimos soluciones reproducibles.</h2>
+      <p>Este sitio forma parte de la práctica de Contenedores con Docker de Tecnologías Emergentes I.</p>
+      <a class="button primary" href="#inicio">Volver al inicio</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="currentYear"></span> NovaStack · Tecnologías Emergentes I</p>
+    <p>HTML · CSS · JavaScript · Docker · Nginx</p>
+  </footer>
+</body>
+</html>
